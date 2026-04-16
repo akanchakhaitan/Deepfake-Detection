@@ -1,0 +1,50 @@
+# Original dataset folders
+deepfake_dataset/
+real_vs_fake/
+image_model/dataset/
+image_model/train/
+image_model/val/
+
+# Video dataset folders
+Celeb-real/
+Celeb-synthesis/
+YouTube-real/
+List_of_testing_videos.txt
+
+# Preprocessed faces
+extracted_faces/
+
+# Model Weights (Ignoring heavy comparison models)
+*.pth
+!image_model/image_model_best.pth
+!video_model/video_model_best.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+
+# Frontend (React/Vite)
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.env
